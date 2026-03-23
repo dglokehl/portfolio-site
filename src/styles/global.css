@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+    --spacing-default: 1.25rem;
+
+    --spacing-header: 4rem;
+    --height-header: 4rem;
+
+    --breakpoint-xs: 32rem;
+    --breakpoint-2xs: 25rem;
+    --breakpoint-3xs: 22.5rem;
+    --breakpoint-4xs: 18.75rem;
+
+    --text-2xs: 0.625rem;
+
+    --color-app-white: #FFFFFF;
+    --color-app-grey-light: #D4D4D4;
+    --color-app-grey-medium: #9E9E9E;
+    --color-app-grey-dark: #707070;
+    --color-app-black: #000000;
+
+    --color-app-bg: var(--color-app-white);
+    --color-app-text: var(--color-app-black);
+}
+
+:root {
+    background-color: var(--color-app-bg);
+    color: var(--color-app-text);
+}
+
+
+/* --- HOVER UTILITIES --- */
+
+@utility hover-none {
+    @apply cursor-pointer select-none duration-75;
+}
+
+@utility hover-75 {
+    @apply cursor-pointer select-none duration-75 pointer-fine:hover:opacity-75;
+}
+
+@utility hover-scale-105 {
+    @apply cursor-pointer select-none duration-75 pointer-fine:hover:scale-105;
+}
+
+
+/* --- OTHER UTILITIES --- */
+
+@utility scrollbar-hidden {
+    @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
